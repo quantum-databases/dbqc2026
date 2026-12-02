@@ -528,6 +528,17 @@ section > ol { max-width: var(--text-width); }
   font-style: italic;
 }
 
+.schedule .chair td {
+  width: auto;
+  padding-block: 0.5rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: normal;
+}
+
 .schedule .keynote td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 
 
