@@ -270,6 +270,23 @@ section > ol { max-width: var(--text-width); }
 .hero-facts dt { color: var(--muted); font-size: 0.875rem; }
 .hero-facts dd { margin: 0; font-size: 1.0625rem; font-weight: 600; }
 
+.hero-photo {
+  margin: 2.5rem 0 0;
+}
+
+.hero-photo img {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.hero-photo figcaption {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+}
+
 
 /* 6. Components ----------------------------------------------------------- */
 
@@ -314,6 +331,16 @@ section > ol { max-width: var(--text-width); }
 }
 .button.outline:hover {
   background: var(--accent-soft);
+  filter: none;
+}
+
+.button:disabled {
+  border-color: var(--rule);
+  background: var(--rule);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+.button:disabled:hover {
   filter: none;
 }
 
